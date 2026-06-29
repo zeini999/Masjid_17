@@ -1,0 +1,110 @@
+.container {
+  position: relative;
+  width: 100%;
+}
+
+.bgTop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background-size: cover;
+  background-position: center;
+  z-index: -2;
+}
+
+.bgBottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background-color: #ffffff;
+  z-index: -2;
+}
+
+.content {
+  position: relative;
+  width: 100%;
+  padding: 80px 20px 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header di atas card */
+.header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.heading {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.subTitle {
+  display: block; /* Biar di bawah heading */
+  font-size: 1rem;
+  letter-spacing: 2px;
+  color: #ffdd57;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.line {
+  width: 60px; /* Sesuaikan panjang garis */
+  height: 4px;
+  background-color: #ffdd57;
+  margin: 0 auto;
+  border-radius: 2px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+  max-width: 1300px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  width: 360px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  padding-bottom: 20px;
+}
+
+.cardImg {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.card h3 {
+  margin: 20px 0 10px;
+  font-size: 1.4rem;
+}
+
+.card p {
+  padding: 0 20px;
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.card a {
+  color: #007BFF;
+  text-decoration: none;
+  font-weight: 500;
+}

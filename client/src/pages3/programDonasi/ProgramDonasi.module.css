@@ -1,0 +1,7 @@
+.container {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 2rem; /* jarak dari hero ke grid */
+}

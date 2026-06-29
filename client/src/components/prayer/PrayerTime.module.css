@@ -1,0 +1,108 @@
+/* CONTAINER */
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px; /* 🔥 lebih lega */
+}
+
+/* WRAPPER */
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px; /* 🔥 lebih luas */
+
+  max-width: 1400px; /* 🔥 diperbesar */
+  width: 100%;
+}
+
+/* CARD */
+.card {
+  width: 320px; /* 🔥 dari 260 → 320 */
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* HEADER */
+.header {
+  background: #f0f0f0;
+  text-align: center;
+  padding: 14px;
+  font-size: 14px; /* 🔥 lebih besar */
+}
+
+.location {
+  color: #3b82f6;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.date {
+  font-size: 12px;
+  color: #555;
+}
+
+/* BODY */
+.body {
+  padding: 14px;
+  color: #222;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 12px; /* 🔥 lebih besar */
+  border-bottom: 1px solid #ddd;
+  font-size: 16px; /* 🔥 dari 14 → 16 */
+  color: #333;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 14px;
+  background: linear-gradient(90deg, #4facfe, #43e97b);
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+/* QUOTE */
+.quote {
+  max-width: 750px; /* 🔥 diperbesar */
+  color: #222;
+  text-align: center;
+}
+
+.quote p {
+  font-size: 26px; /* 🔥 dari 22 → 26 */
+  line-height: 1.7;
+}
+
+.quote span {
+  display: block;
+  margin-top: 24px;
+  font-size: 16px;
+  color: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .wrapper {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .quote p {
+    font-size: 20px;
+  }
+}

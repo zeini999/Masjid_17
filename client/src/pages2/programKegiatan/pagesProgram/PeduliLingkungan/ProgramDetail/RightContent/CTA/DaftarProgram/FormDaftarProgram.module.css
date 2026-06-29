@@ -1,0 +1,80 @@
+.wrapper {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #f3f7f5;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #004d40;
+}
+
+.message {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #d32f2f; /* merah untuk error default, sukses akan override */
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #004d40;
+}
+
+.input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #00bfa5;
+}
+
+.button {
+  padding: 12px;
+  background-color: #00bfa5;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: #008e76;
+}
+
+/* pesan error default */
+.messageError {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #d32f2f; /* merah */
+}
+
+/* pesan sukses */
+.messageSuccess {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #388e3c; /* hijau */
+}

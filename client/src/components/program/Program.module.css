@@ -1,0 +1,125 @@
+/* SECTION */
+.section {
+  padding: 80px 20px;
+  background: #f5f7fb;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #111827;
+}
+
+/* LIST */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin: auto;
+}
+
+/* CARD - 3/4 SCREEN SIZE */
+.card {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 24px; /* Meningkatkan radius border untuk tampilan yang lebih lembut */
+  overflow: hidden;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.12); /* Shadow lebih tebal dan besar */
+  transition: all 0.3s ease-in-out;
+  width: 90%; /* Mengubah ukuran card sedikit lebih lebar (sekarang 90% dari lebar container) */
+  max-width: none;
+  height: 85vh; /* Meningkatkan tinggi card (85% dari tinggi viewport) */
+  margin: 20px auto;
+  position: sticky;
+  top: 50px; /* Memberikan jarak 50px dari atas layar */
+  z-index: 10; /* Pastikan card tetap di atas elemen lain */
+}
+
+.card:hover {
+  transform: translateY(-10px); /* Memberikan efek sedikit terangkat */
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2); /* Shadow lebih besar saat hover */
+}
+
+/* IMAGE */
+.image {
+  width: 50%; /* Gambar akan mengambil 50% dari card */
+  height: 100%;
+  object-fit: cover; /* Memastikan gambar mengisi area tanpa merusak proporsi */
+  transition: all 0.3s ease-in-out;
+}
+
+.card:hover .image {
+  transform: scale(1.1); /* Memperbesar gambar saat hover */
+}
+
+/* CONTENT */
+.content {
+  padding: 40px; /* Menambahkan padding lebih banyak untuk memberi ruang lebih */
+  text-align: left;
+  width: 50%;
+}
+
+.cardTitle {
+  font-size: 32px; /* Membuat ukuran judul lebih besar */
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 12px;
+  text-transform: uppercase; /* Menambahkan kapitalisasi untuk judul yang lebih tegas */
+}
+
+.desc {
+  font-size: 18px; /* Ukuran teks deskripsi lebih besar */
+  color: #6b7280;
+  margin-bottom: 20px;
+  line-height: 1.7;
+}
+
+.schedule {
+  font-size: 16px; /* Membuat ukuran teks jadwal sedikit lebih besar */
+  color: #4b5563;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* BUTTON */
+.button {
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  padding: 14px 26px; /* Membuat tombol lebih besar */
+  border-radius: 999px;
+  font-size: 16px; /* Ukuran tombol sedikit lebih besar */
+  cursor: pointer;
+  transition: 0.3s;
+  text-transform: uppercase;
+}
+
+.button:hover {
+  background: #1e40af;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+    width: 95%; /* Card lebih lebar pada perangkat kecil */
+  }
+
+  .image {
+    width: 100%; /* Gambar menyesuaikan dengan lebar card */
+    height: 250px; /* Gambar lebih kecil pada perangkat kecil */
+  }
+
+  .content {
+    width: 100%;
+  }
+}

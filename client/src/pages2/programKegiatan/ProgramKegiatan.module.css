@@ -1,0 +1,9 @@
+/* Wrapper full-width background */
+.container {
+
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  margin-top: 2rem; /* Jarak dari HeroProgram ke ProgramList */
+}
+
